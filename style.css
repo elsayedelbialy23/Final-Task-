@@ -1,0 +1,120 @@
+body{
+    text-align: center;
+
+    background-color: #CDAF92;
+    text-align: center;
+    font-style: oblique;
+    font-size: large;
+    font-weight: 700;
+    margin:30px;
+}
+h1{
+    text-decoration: double;
+    color: rgb(46, 220, 55);
+    background-color: rgb(86, 85, 85);
+    border-radius: 40px;
+    margin: 5px;
+    padding: 5px;
+
+
+}
+h2{
+    color: whitesmoke;
+   font-size: large;
+   font-family: bold;
+   border: 5px solid rgb(6, 24, 6);
+   border-radius: 50px;
+  
+}
+h4{
+    font-family: initial;
+    color: slateblue;
+    background-color: #f6eee7;
+    border-radius: 10px;
+}
+
+h4{
+    font-size:x-large;
+    font-weight: bold;
+    text-decoration:underline;
+    background-color:antiquewhite ;
+    border: radius 30px; 
+    margin: 30px;
+    font-style: italic;
+  
+}
+p{
+    font-weight: bold;
+    font-size: x-large;
+    font-style: normal;
+    line-height: normal;
+    font-family: Arial, Helvetica, sans-serif;
+}
+h3{
+    color: rgb(238, 9, 9);
+    background-color: #f6eee7;
+    margin: 30px;
+    text-decoration:dashed;
+    font-style: normal;
+    border-radius: 30px;
+}
+ol{
+    background-color:white;
+    font-style: normal;
+    font-weight:bold;
+    font-family: Arial, Helvetica, sans-serif;
+
+    font-size:x-large;
+    line-height: normal; 
+    border: 2px solid orangered;
+
+}
+h5{
+    color:rgb(44, 39, 199);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: larger;
+    font-weight: bolder;
+    background-color:rgb(171, 225, 116);
+   margin: 30px; 
+   border-radius:10;
+}
+ul{
+    font-style: normal;
+    font-size:x-large;
+    font-weight: font;
+    font-family: Arial, Helvetica, sans-serif;
+}
+h6{
+    font-size:x-large;
+    color: red;
+    font-weight: bold;
+    text-decoration: dotted;
+    background-color: azure;
+    border-radius: 30px;
+    margin: 30px;
+    box-shadow: inset;
+}
+button{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size:x-large;
+    font-style: italic;
+    text-decoration:overline;
+    color: #ff0000;
+    background-color: rgb(0, 0, 0);
+}
+input{
+    font-size: 40px;
+}
+th{
+    font-style:normal;
+    font-weight: 400;
+    font-size: 50px;
+    background-color: #24d311;
+    
+
+}
+tr{
+    background-color: #7c6969;
+    border: #f6eee7;
+}
+
